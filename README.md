@@ -20,6 +20,7 @@ For one person tracking their own eating: someone with a calorie goal, a protein
 
 - **Today at a glance.** How many calories are left to your goal, and whether your protein is keeping pace with what you've eaten so far. Green, yellow or red, so you know if the next meal should be protein-heavy.
 - **A week view.** Daily bars against your goal and your minimum, protein marks for each day, and a comparison with the previous week, to see trends rather than single days.
+- **Workout days and body weight.** A separate calorie goal for training days, and a Body tab to log your weight and see its trend next to your eating.
 - **Your own food library.** Products you eat often are saved once, with exact values from the label. Next time the app recognises them and uses your numbers, not a guess.
 - **Voice notes.** Speak instead of typing. The recording is turned into text you can edit.
 - **Manual entry.** Prefer to type? You can always add or correct anything by hand.
