@@ -10,7 +10,7 @@ Personal project · In active development · Sign in with email or Google
 
 </div>
 
-![Calorie Tracker: Eat. Snap. Done. An illustrative meal review card shows a photo and voice note becoming a food log.](docs/preview.svg)
+[![Calorie Tracker: Eat. Snap. Done. An illustrative meal review card shows a photo and voice note becoming a food log.](docs/preview.svg)](https://calorie-tracker-cyan-six.vercel.app/)
 
 No food databases to search. No grams to weigh. No numbers to type. Show the app your plate and it works out the dish, the portion, the calories and the macros. You just check the result.
 
