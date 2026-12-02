@@ -1,0 +1,28 @@
+:root { color-scheme: light; font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #2B2224; background: #FAF3EE; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+.page { width: min(100% - 40px, 720px); margin: 0 auto; padding: 36px 0 48px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: #2B2224; font-weight: 650; text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 12px; }
+header { margin: 40px 0 28px; }
+h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.15; font-weight: 650; letter-spacing: -1.5px; margin: 0 0 14px; }
+h2 { font-size: 21px; line-height: 1.35; letter-spacing: -.3px; margin: 34px 0 10px; }
+p { margin: 0 0 16px; }
+ul, ol { padding-left: 24px; }
+li { margin-bottom: 8px; }
+a { color: #4F6B55; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #4F6B55; outline-offset: 4px; border-radius: 2px; }
+.meta, .eyebrow { color: #6A5A5A; font-size: 14px; }
+.eyebrow { margin-bottom: 12px; }
+.lead { font-size: 20px; color: #6A5A5A; line-height: 1.6; }
+.notice { background: #E6ECE2; border-radius: 18px; padding: 20px 24px; margin: 24px 0; }
+.notice p:last-child { margin-bottom: 0; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 14px; padding: 10px 24px; color: #fff; background: #4F6B55; text-decoration: none; font-weight: 650; }
+.steps { display: grid; gap: 12px; margin: 28px 0; }
+.step { background: #fff; padding: 20px 24px; border: 1px solid #EBDCD3; border-radius: 18px; }
+.step h2 { margin: 0 0 8px; font-size: 18px; }
+.step p { margin: 0; }
+footer { border-top: 1px solid #EBDCD3; margin-top: 40px; padding-top: 20px; font-size: 14px; }
+footer nav { display: flex; flex-wrap: wrap; column-gap: 20px; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 400px) { .page { width: calc(100% - 32px); padding-top: 24px; } .notice, .step { padding: 18px; } }

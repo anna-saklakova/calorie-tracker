@@ -83,7 +83,7 @@ export default defineConfig(({ mode }) => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-          navigateFallbackDenylist: [/^\/auth/, /^\/api\//]
+          navigateFallbackDenylist: [/^\/auth/, /^\/api\//, /^\/(?:about|privacy|terms)(?:\.html)?\/?$/]
         }
       })
     ]

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ChevronRight } from '../components/icons';
+import { LegalFooter } from '../components/LegalFooter';
 import { NumInput, Segmented, SubHeader } from '../components/ui';
 import { todayIso } from '../lib/dates';
 import { convertMacroGoal, fmt, macroTargets, proteinRange } from '../lib/nutrition';
@@ -243,6 +244,7 @@ export function Settings({ data, sync, onBack, onPassword, onSignOut, onExport }
           </button>
         </div>
         <div style={{ fontSize: 12, color: 'var(--faint)', marginTop: 20, padding: '0 4px' }}>Version {__APP_VERSION__}</div>
+        <LegalFooter />
       </div>
     </div>
   );

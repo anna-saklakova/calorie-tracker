@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { Logo } from '../components/icons';
+import { LegalFooter } from '../components/LegalFooter';
 import { SubHeader } from '../components/ui';
 import { authErrorText, resendConfirmation, sendPasswordReset, setNewPassword, signInWithGoogle, signInWithPassword, signUp } from '../lib/supabase';
 
@@ -159,9 +160,10 @@ export function SignIn({ initialError }: { initialError?: string | null }) {
               Already have an account? Sign in
             </button>
           )}
-          <div style={{ fontSize: 12, color: 'var(--faint)', textAlign: 'center', lineHeight: 1.4, marginTop: 4 }}>
-            One email, one account: Google and password sign-in open the same log. Photos are processed to recognize food and not kept after that.
+          <div style={{ fontSize: 12, color: 'var(--ink-2)', textAlign: 'center', lineHeight: 1.5, marginTop: 4 }}>
+            One email, one account: Google and password sign-in open the same log. AI processes photos and voice notes. Saved recognition examples may be retained to improve the app; see our Privacy Policy.
           </div>
+          <LegalFooter />
         </div>
       </div>
     </div>
