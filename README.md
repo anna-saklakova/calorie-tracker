@@ -1,33 +1,26 @@
 # 🥗 Calorie Tracker
 
-**Photo, a few words, done. A meal is logged in about ten seconds.**
+### Eat. Snap. Done.
+**Count calories without counting. Take a photo, say a few words, and your meal is logged in seconds.**
 
-**[Try it live →](https://calorie-tracker-cyan-six.vercel.app)**
+**[Try it →](https://calorie-tracker-cyan-six.vercel.app)**
 
-A food diary that does the counting for you. No searching databases, no weighing every ingredient, no typing numbers: you show your plate, the app works out the rest. Made for one person tracking their own eating, phone first.
+---
 
-## How it works
+No food databases to search. No grams to weigh. No numbers to type. Show the app your plate and it works out the dish, the portion, the calories and the macros. You just check the result.
 
-1. **Show** 📸 a photo of the plate (and the package label, if there is one) plus a short note, typed or spoken.
-2. **Get an estimate** of foods, grams, calories and macros, with the source of each number: your label, your own library, or an estimate.
-3. **Check and save.** Fix anything before it's saved. Your edits are never thrown away.
+**📸 Snap** your plate, or the label on the package &nbsp;·&nbsp; **🎙️ Say** what it was, in a few words &nbsp;·&nbsp; **✅ Check** the estimate and save
 
-## What you get
+## Why you'll like it
 
-- **Today at a glance.** Calories left to your goal and a green / yellow / red protein pace, so you know what the next meal should look like.
-- **Week view.** Daily bars against your goal, protein marks, and a comparison with the previous week.
-- **Your own food library.** Save a product once with its label values, and next time the app uses your numbers instead of a guess.
-- **Workout days and body weight.** A separate goal for training days and a weight trend.
-- **Your data is yours.** Synced across devices, exportable any time.
+- 🎯 **See your day at a glance.** Calories left, plus a protein pace that tells you what the next meal should be.
+- 📈 **Understand your week.** Trends and a comparison with last week, not just single days.
+- 📚 **Teach it your food.** Save a product once, and it uses your exact numbers from then on.
+- 🏋️ **Built for real life.** Workout days with their own goal, plus a body weight trend.
+- 🤝 **Honest by design.** Every number shows where it came from, and an estimate is always marked as one.
+- 🌿 **Calm, not strict.** No streaks, no guilt. A quiet habit, on any phone, with no app store.
 
-## Principles
+---
 
-Honest numbers (an estimate is always marked as one), nothing silently lost, and a calm tone: no streaks, no guilt.
-
-## Status
-
-A personal project in active development. Sign in with email or Google. Works best on a phone: add it to your home screen, no app store needed.
-
-## For developers
-
-Setup and architecture: [docs/technical-notes.md](docs/technical-notes.md)
+*Personal project, in active development. Sign in with email or Google.*
+*For developers: [technical notes](docs/technical-notes.md).*
