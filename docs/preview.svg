@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
+  <title id="title">Calorie Tracker</title>
+  <desc id="description">Eat. Snap. Done. An illustrative meal review card shows a photo and voice note becoming a food log.</desc>
+  <rect width="1200" height="380" rx="24" fill="#faf3ee"/>
+  <circle cx="1070" cy="40" r="180" fill="#e6ece2"/>
+  <circle cx="800" cy="360" r="140" fill="#f3dee2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M56 85C53 65 67 57 88 60C89 80 75 94 56 85Z" fill="#6b8f71"/>
+    <path d="M57 87L78 67" stroke="#faf3ee" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="104" y="86" font-size="24" font-weight="700" fill="#2b2224">Calorie Tracker</text>
+    <text x="56" y="178" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#2b2224">Eat. Snap.</text>
+    <text x="56" y="240" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#4f6b55">Done.</text>
+    <text x="59" y="300" font-size="20" fill="#6a5a5a">A photo. A few words. Your meal, logged.</text>
+    <rect x="666" y="77" width="470" height="240" rx="22" fill="#d8c8bc" opacity="0.45"/>
+    <rect x="660" y="69" width="470" height="240" rx="22" fill="#fff" stroke="#ebdcd3"/>
+    <text x="692" y="110" font-size="14" font-weight="700" letter-spacing="1.6" fill="#6a5a5a">PHOTO + VOICE</text>
+    <circle cx="1051" cy="179" r="49" fill="#faf3ee" stroke="#ebdcd3"/>
+    <circle cx="1051" cy="179" r="35" fill="#fff" stroke="#ebdcd3"/>
+    <path d="M1027 183C1023 168 1032 153 1047 156C1051 170 1044 183 1027 183Z" fill="#6b8f71"/>
+    <path d="M1051 194C1045 179 1055 168 1071 173C1076 188 1065 199 1051 194Z" fill="#e7bc8d"/>
+    <circle cx="1040" cy="196" r="8" fill="#c4624f"/>
+    <text x="692" y="169" font-size="27" font-weight="700" fill="#2b2224">Review your meal.</text>
+    <text x="692" y="209" font-size="22" fill="#6a5a5a">Check it. Save it.</text>
+    <rect x="692" y="247" width="228" height="33" rx="16.5" fill="#e6ece2"/>
+    <path d="M707 263L712 268L722 258" fill="none" stroke="#4f6b55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="733" y="269" font-size="16" fill="#4f6b55">Estimates you review</text>
+  </g>
+</svg>
