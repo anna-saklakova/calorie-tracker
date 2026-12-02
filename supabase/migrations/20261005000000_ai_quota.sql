@@ -5,8 +5,8 @@
 -- -2 when the app-wide limit is reached. No service key is needed on the server.
 --
 -- Limits (change the numbers below and run this file again):
---   per email:   recognize 50, transcribe 100
---   whole app:   recognize 500, transcribe 1000
+--   per email:   recognize 30, transcribe 40
+--   whole app:   recognize 600, transcribe 800   (20 users × the per-email limit)
 --
 -- Counted per email, not per account, and not deleted with the account:
 -- deleting the account and signing up again with the same email doesn't reset the limit.
@@ -54,8 +54,8 @@ begin
     raise exception 'not signed in' using errcode = '28000';
   end if;
 
-  user_limit := case p_kind when 'recognize' then 50 when 'transcribe' then 100 end;
-  app_limit := case p_kind when 'recognize' then 500 when 'transcribe' then 1000 end;
+  user_limit := case p_kind when 'recognize' then 30 when 'transcribe' then 40 end;
+  app_limit := case p_kind when 'recognize' then 600 when 'transcribe' then 800 end;
   if user_limit is null then
     raise exception 'unknown kind %', p_kind using errcode = '22023';
   end if;
