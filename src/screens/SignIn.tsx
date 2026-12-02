@@ -78,10 +78,10 @@ export function SignIn({ initialError }: { initialError?: string | null }) {
 
   const google = () => run(signInWithGoogle); // redirects away
 
-  const title = mode === 'signin' ? 'Food log that keeps up with you' : mode === 'signup' ? 'Create your account' : 'Reset your password';
+  const title = mode === 'signin' ? 'Calories' : mode === 'signup' ? 'Create your account' : 'Reset your password';
   const sub =
     mode === 'signin'
-      ? 'Log meals with a photo or voice note. See your calories and macros at a glance.'
+      ? 'Track meals, calories and macros.'
       : mode === 'signup'
         ? 'Your log is saved to your account, so it’s there on any device you sign in on.'
         : 'Enter your email and we’ll send you a link to set a new password.';
@@ -89,19 +89,16 @@ export function SignIn({ initialError }: { initialError?: string | null }) {
   return (
     <div className="screen" style={{ animation: 'ctFade .3s' }}>
       {mode !== 'signin' && <SubHeader title="" onBack={() => switchMode('signin')} />}
-      <div className="scroll" style={{ display: 'flex', flexDirection: 'column', padding: '0 28px calc(28px + var(--safe-b))' }}>
-        <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '32px 0 24px' }}>
-          {mode === 'signin' && (
-            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              <Logo />
-              <div style={{ fontSize: 26, fontWeight: 600, letterSpacing: -1 }}>Calories</div>
-            </div>
-          )}
-          <h1 style={{ fontSize: mode === 'signin' ? 32 : 28, fontWeight: 600, letterSpacing: -1, lineHeight: 1.1, margin: mode === 'signin' ? '24px 0 0' : 0, textWrap: 'pretty' }}>{title}</h1>
-          <div style={{ fontSize: 16, color: 'var(--muted)', marginTop: 12, lineHeight: 1.45, textWrap: 'pretty' }}>{sub}</div>
+      <div className="scroll" style={{ display: 'flex', flexDirection: 'column', minHeight: 0, justifyContent: mode === 'signin' ? 'safe center' : undefined, padding: mode === 'signin' ? '20px 28px calc(20px + var(--safe-b))' : '0 28px calc(28px + var(--safe-b))' }}>
+        <div style={{ flex: mode === 'signin' ? '0 0 auto' : 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: mode === 'signin' ? '0 0 28px' : '32px 0 24px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+            {mode === 'signin' && <Logo />}
+            <h1 style={{ fontSize: 28, fontWeight: 600, letterSpacing: -1, lineHeight: 1.1, margin: 0, textWrap: 'pretty' }}>{title}</h1>
+          </div>
+          <div style={{ fontSize: 16, color: mode === 'signin' ? 'var(--ink-2)' : 'var(--muted)', marginTop: mode === 'signin' ? 16 : 12, lineHeight: 1.45, textWrap: 'pretty' }}>{sub}</div>
         </div>
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', flexShrink: 0, gap: 10 }}>
           {mode !== 'forgot' && (
             <>
               <button className="btn-dark" onClick={google} disabled={busy}>
