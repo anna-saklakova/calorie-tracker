@@ -88,6 +88,8 @@ Supabase делает это сам (automatic identity linking): если че�
 
 **Authentication → Sign In / Providers → Google**: должен быть ON (уже настроен).
 
+**Чтобы входить мог любой, а не только тестовые пользователи:** Google Cloud Console → APIs & Services → **OAuth consent screen** (в новом интерфейсе раздел **Audience**) → **Publishing status: Testing** → **Publish app** → Confirm. Статус станет «In production». Пока приложение просит только базовые данные (email, профиль, openid), проверка Google не нужна. Предупреждение «unverified app» и лимит в 100 пользователей бывают только у приложений с чувствительными скоупами.
+
 На экране выбора аккаунта Google показывает название приложения из Google Cloud. Проверь **Google Cloud Console → APIs & Services → OAuth consent screen (Branding) → App name** = `Calorie tracker`. Строка «to continue to gcpctajvplyvpqwrjond.supabase.co» убирается только платным custom domain в Supabase, это необязательно.
 
 ## 7. Очистка тестовых данных (один раз)

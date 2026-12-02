@@ -85,6 +85,7 @@ export function authErrorText(e: unknown): string {
   if (code === 'user_already_exists') return 'This email already has an account';
   if (code === 'email_address_invalid' || /invalid.*email/i.test(msg)) return 'Check the email address';
   if (code.startsWith('over_') || err?.status === 429 || /rate|too many/i.test(msg)) return 'Too many tries. Wait a minute and try again';
+  if (/database error saving new user|signups_paused_today/i.test(msg)) return 'Sign-ups are paused for today. Try again tomorrow';
   if (code === 'session_not_found' || code === 'session_expired') return 'Your session expired. Sign in again';
   return 'Something went wrong. Check your connection and try again';
 }
