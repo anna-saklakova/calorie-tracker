@@ -1,41 +1,39 @@
-# Calorie Tracker
+# 🥗 Calorie Tracker
 
-**Log a meal in about ten seconds: take a photo, say a few words, check the result.**
+### 📸 Photo → 🗣️ a few words → ✅ done. Meal logged in ~10 seconds.
 
-🔗 **Try it: [calorie-tracker-cyan-six.vercel.app](https://calorie-tracker-cyan-six.vercel.app)**
+👉 **[Try it live](https://calorie-tracker-cyan-six.vercel.app)** 👈
 
-Calorie Tracker is a personal food diary for your phone. It is built for people who want to know roughly what and how much they eat, but don't want to search a food database, weigh every ingredient or type in numbers. You show the app your plate, and it does the counting.
+A food diary that does the counting for you. No searching databases, no weighing every ingredient, no typing numbers. Just show your plate. 🍽️
 
-## Who it's for
+---
 
-For one person tracking their own eating: someone with a calorie goal, a protein target, or simply a wish to see how the week actually went. It is designed phone-first and works as an app on your home screen, with no store download.
+## ⚡ How it works
 
-## How it works
+| | |
+|---|---|
+| 📸 **Show** | Photo of the plate (+ the package label, if any) and a short note, typed or spoken 🎤 |
+| 🤖 **Estimate** | Foods, grams, calories, protein, fat, carbs, and where each number came from |
+| ✏️ **Check** | Fix anything before saving. Your edits are never thrown away |
 
-1. **Show your meal.** Take a photo of the plate, add a photo of the package label if there is one, and write or dictate a short note ("two eggs and toast, about 200 g of yoghurt").
-2. **Get an estimate.** The app works out what is on the plate, how many grams of each food, and the calories, protein, fat and carbs. It tells you where each number came from: the label you photographed, your own library, or an estimate.
-3. **Check and save.** You see the list before anything is saved. Fix a weight, add a forgotten snack, remove a wrong item, or ask it to re-check. Your edits are never thrown away.
+## ✨ What you get
 
-## What you get
+- 🎯 **Today at a glance:** calories left, plus a 🟢🟡🔴 protein pace so you know what the next meal should be
+- 📊 **Week view:** bars vs. your goal, protein marks per day, and a comparison with last week
+- 📚 **Your food library:** save a product once with label values; next time it's recognised and uses *your* numbers
+- 🏋️ **Workout days and ⚖️ body weight:** a separate goal for training days, plus a weight trend
+- ☁️ **Synced and yours:** works on all your devices, export your data any time
 
-- **Today at a glance.** How many calories are left to your goal, and whether your protein is keeping pace with what you've eaten so far. Green, yellow or red, so you know if the next meal should be protein-heavy.
-- **A week view.** Daily bars against your goal and your minimum, protein marks for each day, and a comparison with the previous week, to see trends rather than single days.
-- **Workout days and body weight.** A separate calorie goal for training days, and a Body tab to log your weight and see its trend next to your eating.
-- **Your own food library.** Products you eat often are saved once, with exact values from the label. Next time the app recognises them and uses your numbers, not a guess.
-- **Voice notes.** Speak instead of typing. The recording is turned into text you can edit.
-- **Manual entry.** Prefer to type? You can always add or correct anything by hand.
-- **Your data stays yours.** Everything is saved to your account and synced across your devices. You can export it as a file at any time.
+## 💛 Principles
 
-## Principles
+- 🎯 **Honest numbers:** label → your library → estimate, and an estimate is always marked as one
+- 🛟 **Nothing gets lost:** photos, notes and voice are never silently dropped
+- 🌿 **Calm, not strict:** no streaks, no guilt, just a quiet daily habit
 
-- **Honest numbers.** Label values beat library values, library values beat estimates, and an estimate is always marked as one.
-- **Nothing is lost.** Photos, notes and voice recordings are never silently dropped, and a failed recognition leaves everything you entered in place.
-- **Calm, not strict.** No streaks, no guilt, no sports-tracker pressure. A warm, quiet design for a daily habit.
+## 🚧 Status
 
-## Status
+A personal project in active development. Sign in with email or Google. 📱 Works best on a phone: add it to your home screen, no app store needed.
 
-A personal project in active development. You need an account to use it (email or Google).
+## 🛠️ For developers
 
-## For developers
-
-Setup instructions, architecture and implementation details are in [docs/technical-notes.md](docs/technical-notes.md).
+Setup and architecture: [docs/technical-notes.md](docs/technical-notes.md)
