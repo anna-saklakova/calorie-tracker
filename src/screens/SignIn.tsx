@@ -78,11 +78,9 @@ export function SignIn({ initialError }: { initialError?: string | null }) {
 
   const google = () => run(signInWithGoogle); // redirects away
 
-  const title = mode === 'signin' ? 'Food log that keeps up with you' : mode === 'signup' ? 'Create your account' : 'Reset your password';
+  const title = mode === 'signin' ? 'Calories' : mode === 'signup' ? 'Create your account' : 'Reset your password';
   const sub =
-    mode === 'signin'
-      ? 'Sign in to see your days and library on any device.'
-      : mode === 'signup'
+    mode === 'signup'
         ? 'Your log is saved to your account, so it’s there on any device you sign in on.'
         : 'Enter your email and we’ll send you a link to set a new password.';
 
@@ -91,9 +89,11 @@ export function SignIn({ initialError }: { initialError?: string | null }) {
       {mode !== 'signin' && <SubHeader title="" onBack={() => switchMode('signin')} />}
       <div className="scroll" style={{ display: 'flex', flexDirection: 'column', padding: '0 28px calc(28px + var(--safe-b))' }}>
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '32px 0 24px' }}>
-          {mode === 'signin' && <Logo />}
-          <h1 style={{ fontSize: mode === 'signin' ? 34 : 28, fontWeight: 600, letterSpacing: -1, lineHeight: 1.1, margin: mode === 'signin' ? '28px 0 0' : 0, textWrap: 'pretty' }}>{title}</h1>
-          <div style={{ fontSize: 16, color: 'var(--muted)', marginTop: 12, lineHeight: 1.45, textWrap: 'pretty' }}>{sub}</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+            {mode === 'signin' && <Logo />}
+            <h1 style={{ fontSize: mode === 'signin' ? 34 : 28, fontWeight: 600, letterSpacing: -1, lineHeight: 1.1, margin: 0, textWrap: 'pretty' }}>{title}</h1>
+          </div>
+          {mode !== 'signin' && <div style={{ fontSize: 16, color: 'var(--muted)', marginTop: 12, lineHeight: 1.45, textWrap: 'pretty' }}>{sub}</div>}
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
